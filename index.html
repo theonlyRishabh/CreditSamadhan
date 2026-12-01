@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EMI Studio — Plan your loan. Own your future.</title>
+    <meta
+      name="description"
+      content="A precise, private loan EMI calculator. Model your monthly instalment, interest cost, amortization schedule and repayment plan in seconds."
+    />
+    <meta name="theme-color" content="#f6f5f1" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0a0b10" media="(prefers-color-scheme: dark)" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="canonical" href="https://emi-studio.example.com/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="EMI Studio — Plan your loan. Own your future." />
+    <meta
+      property="og:description"
+      content="Model your EMI, interest cost and amortization schedule with a calculator designed for clarity. Private by default, accurate by design."
+    />
+    <meta property="og:image" content="/og.png" />
+    <meta property="og:site_name" content="EMI Studio" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="EMI Studio — Plan your loan. Own your future." />
+    <meta
+      name="twitter:description"
+      content="A precise, private EMI calculator for smarter borrowing decisions."
+    />
+    <meta name="twitter:image" content="/og.png" />
+
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem("emi-studio-theme");
+          var dark = stored
+            ? stored === "dark"
+            : window.matchMedia("(prefers-color-scheme: dark)").matches;
+          document.documentElement.classList.toggle("dark", dark);
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
