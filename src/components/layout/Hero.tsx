@@ -192,20 +192,10 @@ export function Hero() {
       <div className="relative mx-auto w-full max-w-[1180px] px-5 pb-16 pt-14 sm:px-6 sm:pb-20 sm:pt-20 lg:px-8 lg:pb-24 lg:pt-24">
         <div className="grid items-center gap-14 lg:grid-cols-[1.03fr_0.97fr] lg:gap-12">
           <div>
-            <div
-              className="inline-flex animate-fade-up items-center gap-2 rounded-full border border-line bg-surface/70 px-3 py-1.5 text-[10.5px] font-semibold uppercase tracking-[0.16em] text-muted shadow-sm backdrop-blur"
-              style={{ animationDelay: "40ms" }}
-            >
-              <span className="relative flex h-1.5 w-1.5" aria-hidden="true">
-                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-accent opacity-40" />
-                <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-accent" />
-              </span>
-              Smart Financial Planning
-            </div>
 
             <h1
               id="hero-heading"
-              className="mt-6 animate-fade-up text-[clamp(2.6rem,6.4vw,4.35rem)] font-semibold leading-[0.98] tracking-[-0.05em] text-ink"
+              className="mt-6 animate-fade-up text-[clamp(2.6rem,6.4vw,4.35rem)] font-serif leading-[0.98] tracking-[-0.05em] text-ink"
               style={{ animationDelay: "110ms" }}
             >
               Plan your loan.
