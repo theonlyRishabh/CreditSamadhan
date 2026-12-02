@@ -27,6 +27,7 @@ export default {
       fontFamily: {
         sans: ['"Manrope Variable"', "Manrope", "ui-sans-serif", "system-ui", "sans-serif"],
         serif: ['"Instrument Serif"', "Georgia", "serif"],
+        honking: ['"Honking"', "cursive"],
       },
       letterSpacing: {
         tightest: "-0.045em",

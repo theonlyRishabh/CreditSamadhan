@@ -195,7 +195,7 @@ export function Hero() {
 
             <h1
               id="hero-heading"
-              className="mt-6 animate-fade-up text-[clamp(2.6rem,6.4vw,4.35rem)] font-serif leading-[0.98] tracking-[-0.05em] text-ink"
+              className="mt-6 animate-fade-up text-[clamp(2.6rem,6.4vw,4.35rem)] font-honking leading-[0.98] tracking-[-0.05em] text-ink"
               style={{ animationDelay: "110ms" }}
             >
               Plan your loan.
